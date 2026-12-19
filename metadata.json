@@ -1,0 +1,6 @@
+{
+  "name": "زندگی پارسا",
+  "description": "بازی شبیه‌ساز سه‌بعدی زندگی واقعی پارسا در ایران با قابلیت مهاجرت تدریجی به آلمان، آمریکا و دبی، اقتصاد واقعی، چرخه شبانه‌روز، گفتگوهای آفلاین و زبان‌های بومی هر کشور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
